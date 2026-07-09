@@ -19,4 +19,7 @@ public interface ProductMapper {
 
     @Delete("delete from product where id = #{id}")
     void delete(Long id);
+
+    @Update("update product set name = #{name}, price = #{price} where id = #{id}")
+    void update(Product product);
 }
